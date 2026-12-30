@@ -1,0 +1,8 @@
+# Verified pre-remediation 2025 commit-history fingerprints (legacy admin seeder credential
+# removed from HEAD & README.md and documented in Section 9.1; plus 1 UserFactory test-fixture
+# false positive). Bound to exact 2025 commit SHAs so any new finding in new commits fails CI.
+0ed5c3ea1679f2b72ddfc486263f7edaa506b09f:database/seeders/DatabaseSeeder.php:php-hardcoded-password:18
+a631d587741a434cd022da28457065772cf7d4c9:database/seeders/AdminUserSeeder.php:php-hardcoded-password:17
+a631d587741a434cd022da28457065772cf7d4c9:database/seeders/DatabaseSeeder.php:php-hardcoded-password:23
+1ba8703f8f903db3f0b67c5d013dbbcd04f46bb2:database/seeders/AdminUserSeeder.php:php-hardcoded-password:20
+106072346ba0e12a19a06d5c68eb5b570c5fee46:database/factories/UserFactory.php:php-hardcoded-password:30
